@@ -1,0 +1,24 @@
+**Wiki DemografiaBrasil Home**
+
+//**IBGE:**//
+# Índices
+## ftp: ftp.ibge.gov.br
+### https://github.com/brasilcomcenso/DemografiaBrasil/wiki/%C3%8Dndice-de-ftp:--ftp.ibge.gov.br-
+## ftp: geoftp.ibge.gov.br
+### https://github.com/brasilcomcenso/DemografiaBrasil/wiki/%C3%8Dndice-de-ftp:--geoftp.ibge.gov.br-
+# Censo Demográfico
+## Arquivos
+### https://github.com/brasilcomcenso/DemografiaBrasil/wiki/CENSO-DEMOGR%C3%81FICO-2000
+## Variáveis das planilhas
+### https://github.com/brasilcomcenso/DemografiaBrasil/wiki/Vari%C3%A1veis-das-planilhas-do-Censo-Demogr%C3%A1fico-do-IBGE,-2000
+# Setores Censitários
+## Códigos de Situação
+### https://github.com/brasilcomcenso/DemografiaBrasil/wiki/C%C3%B3digos-de-Situa%C3%A7%C3%A3o-do-setor-censit%C3%A1rio
+## Setores Censitários
+### https://github.com/brasilcomcenso/DemografiaBrasil/wiki/Setores-Censit%C3%A1rios
+## Estrutura de caracteres e dígitos do Geocódigo
+### https://github.com/brasilcomcenso/DemografiaBrasil/wiki/Estrutura-de-caracteres-d%C3%ADgitos-do-Geoc%C3%B3digo
+# Bancos de Dados
+## [IBGE PostgreSQL]
+### https://github.com/brasilcomcenso/DemografiaBrasil/wiki/IBGE---PostgreSQL
+
