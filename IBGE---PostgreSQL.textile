@@ -1,4 +1,6 @@
-O arquivo bcim_2016-11-03.tar contém uma cópia em formato tar gerada pelo utilitário
+
+
+O arquivo bcim_2016-11-03.tar (http://geoftp.ibge.gov.br/cartas_e_mapas/bases_cartograficas_continuas/bcim/versao2016/postgis/bcim_2016_21_11_2018.tar) contém uma cópia em formato tar gerada pelo utilitário
 pg_dump (versão PostgreSQL 9.3.1).
 Este utilitário é facilmente encontrado em máquinas onde esteja instalado o PGAdmin III 1.18.1.
 É possível restaurar o dump através da interface do PGAdmin III 1.18.1 (clicando com o botão
